@@ -108,7 +108,7 @@ dev = [
 # be openable with `numpy.load`, so `[rag]` ships what you need to *use* the
 # output. Do not delete it as unused; it is a deliberate consumer-side
 # declaration (and sentence-transformers pulls it in regardless).
-rag = ["sentence-transformers>=3.0", "numpy>=1.24"]
+rag = ["sentence-transformers>=6.3.0", "numpy>=1.24"]
 # The same dense retrieval without torch. `model2vec` is a static-embedding
 # model -- a token -> vector table plus mean pooling, no transformer forward
 # pass -- so inference is numpy and nothing here pulls torch or the NVIDIA
